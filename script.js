@@ -236,3 +236,4 @@ taskForm.addEventListener("submit", addTask);
 applyTheme(localStorage.getItem("theme") || "dark");
 
 renderTasks();
+
