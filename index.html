@@ -5,51 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskFlow</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
     <main class="container">
+
         <header>
-            <h1>TaskFlow</h1>
-            <p>Organize your tasks, simplify your day.</p>
+            <div>
+                <h1>TaskFlow</h1>
+                <p>Organize your tasks, simplify your day.</p>
+            </div>
+
+            <button id="themeBtn">Light Mode</button>
         </header>
 
-        <div class="task-input">
-            <input type="text" id="taskInput"
-                   placeholder="Enter a new task...">
-            <button id="addBtn">+ Add Task</button>
+        <div class="progress-section">
+            <div class="progress-info">
+                <span>Task Progress</span>
+                <span id="progressText">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <p id="completedCounter">
+                0 of 0 tasks completed
+            </p>
         </div>
+
+        <form class="task-input" id="taskForm">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+                maxlength="150"
+                aria-label="New task"
+                required
+            >
+            <button type="submit" id="addBtn">
+                + Add Task
+            </button>
+        </form>
 
         <div class="filters">
-            <button class="active">All</button>
-            <button>Pending</button>
-            <button>Completed</button>
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="pending">Pending</button>
+            <button data-filter="completed">Completed</button>
         </div>
 
-        <ul id="taskList">
-            <li>
-                <input type="checkbox">
-                <span>Learn HTML and CSS</span>
-                <button class="delete-btn">Delete</button>
-            </li>
+        <ul id="taskList"></ul>
 
-            <li>
-                <input type="checkbox">
-                <span>Practice JavaScript</span>
-                <button class="delete-btn">Delete</button>
-            </li>
-
-            <li>
-                <input type="checkbox">
-                <span>Push project to GitHub</span>
-                <button class="delete-btn">Delete</button>
-            </li>
-        </ul>
+        <p id="emptyMessage" hidden>No tasks found.</p>
 
         <footer>
-            <p>3 tasks remaining</p>
+            <p id="taskCounter">0 tasks remaining</p>
             <button id="clearBtn">Clear Completed</button>
         </footer>
+
     </main>
 
 </body>
