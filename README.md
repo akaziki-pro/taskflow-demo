@@ -1,1 +1,1 @@
-TaskFlow - Demo
+TaskFlow - Frontend
