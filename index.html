@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Organize your tasks, simplify your day.</p>
+        </header>
+
+        <div class="task-input">
+            <input type="text" id="taskInput"
+                   placeholder="Enter a new task...">
+            <button id="addBtn">+ Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button class="active">All</button>
+            <button>Pending</button>
+            <button>Completed</button>
+        </div>
+
+        <ul id="taskList">
+            <li>
+                <input type="checkbox">
+                <span>Learn HTML and CSS</span>
+                <button class="delete-btn">Delete</button>
+            </li>
+
+            <li>
+                <input type="checkbox">
+                <span>Practice JavaScript</span>
+                <button class="delete-btn">Delete</button>
+            </li>
+
+            <li>
+                <input type="checkbox">
+                <span>Push project to GitHub</span>
+                <button class="delete-btn">Delete</button>
+            </li>
+        </ul>
+
+        <footer>
+            <p>3 tasks remaining</p>
+            <button id="clearBtn">Clear Completed</button>
+        </footer>
+    </main>
+
+</body>
+</html>
